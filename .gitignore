@@ -1,0 +1,12 @@
+.venv/
+.env*
+cache/
+__pycache__/
+*.sqlite*
+*.png
+*.json
+*.csv
+*.npz
+*.pt
+*.safetensors
+.DS_Store
